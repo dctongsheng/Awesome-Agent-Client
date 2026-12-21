@@ -28,6 +28,7 @@
 
 - [ChatGPT Desktop](https://chatgpt.com/features/desktop/) - ChatGPT 桌面客户端，支持文件、截图、语音和桌面快捷入口。Platforms: macOS, Windows. Type: Desktop. License: Proprietary / Freemium. Last checked: 2026-06-24.
 - [Claude Desktop](https://claude.com/download) - Claude 桌面客户端，支持聊天、桌面扩展以及 Claude 的 Agent 产品入口。Platforms: macOS, Windows. Type: Desktop. License: Proprietary / Freemium. Last checked: 2026-06-24.
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## Agentic IDE 与工作区
 
