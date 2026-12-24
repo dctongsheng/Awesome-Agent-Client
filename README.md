@@ -62,6 +62,7 @@
 - [AnythingLLM Desktop](https://anythingllm.com/) - 本地优先桌面 AI 应用，支持 RAG、自定义工具、MCP 和 AI Agent 工作流。Platforms: macOS, Windows, Linux. Type: Desktop. License: Open source / Commercial. Last checked: 2026-06-24.
 - [OpenHands](https://www.openhands.dev/) - 开源软件工程 Agent 平台，提供 Web UI、CLI 和开发者控制界面。Platforms: Web, CLI, self-hosted. Type: Web / CLI / Agent canvas. License: Open source / Commercial. Last checked: 2026-06-24.
 - [Hermes Agent](https://hermes-agent.nousresearch.com/) - Nous Research 构建的开源自进化 AI Agent，提供桌面和 CLI 入口，支持持久记忆、工具调用和从经验中学习技能。Platforms: macOS, Windows, Linux. Type: Desktop / CLI / Agent runtime. License: Open source / MIT. Last checked: 2026-06-24.
+- [Warding](https://warding.dev/acp/) - Mac 测试版支持用一个本机编程智能体审查另一个智能体的 Git 改动，并将选中的审查意见发回原对话。 Platforms: macOS. Type: Desktop. License: Open source / Apache-2.0. Last checked: 2026-12-23.
 
 ## 相关标准与生态
 
